@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/alnna-portfolio/static/css/main.9c64fe7c.css",
+    "main.js": "/alnna-portfolio/static/js/main.c52f0628.js",
+    "static/js/453.26ac3696.chunk.js": "/alnna-portfolio/static/js/453.26ac3696.chunk.js",
+    "index.html": "/alnna-portfolio/index.html",
+    "main.9c64fe7c.css.map": "/alnna-portfolio/static/css/main.9c64fe7c.css.map",
+    "main.c52f0628.js.map": "/alnna-portfolio/static/js/main.c52f0628.js.map",
+    "453.26ac3696.chunk.js.map": "/alnna-portfolio/static/js/453.26ac3696.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c64fe7c.css",
+    "static/js/main.c52f0628.js"
+  ]
+}
