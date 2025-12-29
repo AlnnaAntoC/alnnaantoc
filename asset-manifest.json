@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/alnna-portfolio/static/css/main.9c64fe7c.css",
-    "main.js": "/alnna-portfolio/static/js/main.c52f0628.js",
-    "static/js/453.26ac3696.chunk.js": "/alnna-portfolio/static/js/453.26ac3696.chunk.js",
-    "index.html": "/alnna-portfolio/index.html",
-    "main.9c64fe7c.css.map": "/alnna-portfolio/static/css/main.9c64fe7c.css.map",
-    "main.c52f0628.js.map": "/alnna-portfolio/static/js/main.c52f0628.js.map",
-    "453.26ac3696.chunk.js.map": "/alnna-portfolio/static/js/453.26ac3696.chunk.js.map"
+    "main.css": "/alnnaantoc/static/css/main.9c64fe7c.css",
+    "main.js": "/alnnaantoc/static/js/main.645526d8.js",
+    "static/js/453.26ac3696.chunk.js": "/alnnaantoc/static/js/453.26ac3696.chunk.js",
+    "index.html": "/alnnaantoc/index.html",
+    "main.9c64fe7c.css.map": "/alnnaantoc/static/css/main.9c64fe7c.css.map",
+    "main.645526d8.js.map": "/alnnaantoc/static/js/main.645526d8.js.map",
+    "453.26ac3696.chunk.js.map": "/alnnaantoc/static/js/453.26ac3696.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.9c64fe7c.css",
-    "static/js/main.c52f0628.js"
+    "static/js/main.645526d8.js"
   ]
 }
